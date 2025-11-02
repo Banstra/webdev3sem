@@ -1,0 +1,48 @@
+body{
+    margin: 0;
+}
+header{
+    background-color: black;
+    padding: 1%;
+    color: white;
+     
+            display: flex;
+            flex-direction: row;
+            flex-wrap: nowrap;
+            align-content: center;
+            justify-content:flex-start;
+            align-items: center;
+}
+.compact-logo{
+    margin-inline-end: 35%;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+model-viewer{
+    height: 20rem;
+}
+footer{
+    
+        text-align: center;
+        padding: 10px;
+        position: fixed;
+        display: flex;
+        bottom: 0;
+        width: 100%;
+        align-items: center;
+        flex-direction: row;
+            flex-wrap: nowrap;
+            align-content: center;
+            justify-content: center;
+}
